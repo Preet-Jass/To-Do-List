@@ -42,7 +42,6 @@ taskList.addEventListener('click', (event) => {
         let id = Number(listItem.dataset.id);
 
         todos = todos.filter(task => task.id !== id);
-        console.log(todos);
         listItem.remove();
     }
     
